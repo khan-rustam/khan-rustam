@@ -3,15 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=khan-rustam&label=Profile%20views&color=0e75b6&style=flat" alt="khan-rustam" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=khan-rustam" alt="khan-rustam" /></a> </p>
-
 <p align="left"> <a href="https://twitter.com/kh4n2809" target="blank"><img src="https://img.shields.io/twitter/follow/kh4n2809?logo=twitter&style=for-the-badge" alt="kh4n2809" /></a> </p>
 
-- 🌱 I’m currently learning **Prompt Engineering & Ai Agent Devlopment**
+- 🌱 I’m currently learning **Development Operations**
 
 - 👨‍💻 All of my projects are available at [portfolio](https://rustam-one.vercel.app/)
-
-- 💬 Ask me about **MERN, Websites, AI, AI Agents & Etc.**
 
 - 📫 How to reach me **Rustam.khan28@outlook.com**
 
