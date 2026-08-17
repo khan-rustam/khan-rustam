@@ -1,44 +1,89 @@
-<h1 align="center">Hi 👋, I'm Rustam Khan</h1>
-<h3 align="center">🚀 Full-Stack Web Developer | Technical Director at SparkShift Digital</h3>
+# Rustam Khan
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=khan-rustam&label=Profile%20views&color=0e75b6&style=flat" alt="khan-rustam" /> </p>
+**Full-Stack Developer** - payments, marketplaces, and systems where being wrong costs money.
 
-<p align="left"> <a href="https://twitter.com/kh4n2809" target="blank"><img src="https://img.shields.io/twitter/follow/kh4n2809?logo=twitter&style=for-the-badge" alt="kh4n2809" /></a> </p>
-
-- 🌱 I’m currently learning **Development Operations**
-
-- 👨‍💻 All of my projects are available at [portfolio](https://rustam-one.vercel.app/)
-
-- 📫 How to reach me **Rustam.khan28@outlook.com**
-
-- 📄 Know about my experiences [RESUME](https://drive.google.com/file/d/1xzAKHlZoIYu17s3GM9_aFuhm5Vn75Dp1/view?usp=sharing)
-
-- ⚡ Fun fact **Code is like humor. When you have to explain it, it’s bad.**
-
-
-# 💫 About Me:
-👨‍💻 I’m currently working on<br>Building **modern full-stack web apps** with **Next.js**, **Node.js**, and **MongoDB** for clients across industries — from digital agencies to NGOs and e-commerce brands. Currently scaling **Kayease Global** and **SparkShift Digital**, focusing on sleek UI/UX and smooth animations using **Framer Motion** and **Tailwind CSS**.<br><br>🤝 I’m looking to collaborate on<br>* Open-source MERN/Next.js projects<br>* UI/UX heavy dashboards or SaaS tools<br>* Creative product ideas that mix tech and design<br>* Building templates for **ThemeForest** or **Shopify**<br><br>🧠 I’m currently learning<br>* **Next.js 15**, **Server Actions**, and **Edge Functions**<br>* **AI integration** in web apps (OpenAI API + LangChain)<br>* **Advanced animation workflows** using Framer Motion & GSAP<br><br>💬 Ask me about<br>* Building a full-stack app from scratch (frontend → backend → deployment)<br>* Improving website speed and SEO with smart Next.js strategies<br>* How to make websites that *actually feel premium*<br>* Freelancing tips and managing client projects solo<br><br>💡 I’m looking for help with <br>Scaling **SparkShift Digital**’s reach — especially in **lead generation**, **automation**, and **international collaborations**.<br><br>⚡ Fun fact <br>I can spend hours perfecting one animation — because if it doesn’t *feel* right, it’s not done. Also, I once built an NGO website that runs smoother than most startups’ portals. 😎<br>
-
-
-## 🌐 Socials:
-<p align="left">
-<a href="https://twitter.com/kh4n2809" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="kh4n2809" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/khan-rustam/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="khan-rustam/" height="30" width="40" /></a>
-<a href="https://instagram.com/____rustam.___" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="____rustam.___" height="30" width="40" /></a>
-</p>
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=plastic&logo=chakraui&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=plastic&logo=daisyui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=plastic&logo=chart.js&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=plastic&logo=ejs&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=plastic&logo=expo&logoColor=#D04A37) ![Esbuild](https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=plastic&logo=esbuild&logoColor=black) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=plastic&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=plastic&logo=laravel&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=plastic&logo=mui&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=plastic&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=plastic&logo=pnpm&logoColor=f69220) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=plastic&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=plastic&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=plastic&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=plastic&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=plastic&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=plastic&logo=WordPress&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=plastic&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=plastic&logo=Sequelize&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=plastic&logo=Prisma&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=plastic&logo=babel&logoColor=black) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=plastic&logo=eslint&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=plastic&logo=prettier&logoColor=black) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=plastic&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=khan-rustam&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=khan-rustam&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=khan-rustam&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=khan-rustam&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[LinkedIn](https://www.linkedin.com/in/khan-rustam/) | khanrustam2809@gmail.com
 
 ---
-[![](https://visitcount.itsvg.in/api?id=khan-rustam&icon=2&color=7)](https://visitcount.itsvg.in)
+
+I build web platforms end to end - React and Next.js on the front, Python/FastAPI and Node/NestJS behind, PostgreSQL underneath, deployed and maintained on real infrastructure.
+
+Most of my work sits in systems where a bug moves money rather than a button: a mobile-money platform on live MTN and Orange rails, a P2P crypto marketplace with escrow, a six-vertical booking super-app, e-commerce with cash-on-delivery settlement.
+
+**Currently** Full Stack Developer at Aashita Technosoft, taking selected freelance work alongside it.
+
+## Flagship work
+
+### QuataPay - Mobile money and card payments, Cameroon
+
+Wallets, agent cash-in/out, merchant POS, bill pay, remittances, virtual cards. Live on MTN MoMo and Orange Money.
+
+272 tables | 1,390 endpoints | 475 pages | 3 Flutter apps | ~687k lines
+
+**The hard problem.** Users are on networks where a timed-out request has an unknown outcome, so retries are the normal case, not the edge case. Balances derive from an append-only ledger where every entry carries a database-unique idempotency key. A replayed transfer hits a constraint and returns the original result instead of moving money twice. Optimistic locking on a balance column would have been simpler to write and impossible to audit.
+
+### Abaqwa - Six-vertical booking super-app, Cameroon
+
+Hotels, ride-hailing, parcels, intercity bus, car rental, errands - one customer app, a driver app, a hotel-staff app and a large admin console.
+
+186 tables | 874 endpoints | 12 roles | 1,276 backend tests | ~404k lines
+
+**The hard problem.** Keeping six unrelated booking types on one schema. Each vertical got its own tables and state machine; only money, identity, notifications and support are shared. A generic bookings table with a type column makes the question "why did this charge the wrong commission" unanswerable.
+
+### QuataFood - Delivery marketplace, Cameroon
+
+Customers, riders, restaurants with a POS, admin. Three native apps and five web portals on one backend.
+
+122 tables | 567 endpoints | 2,577 end-to-end tests | ~370k lines
+
+**The hard problem.** Getting a live order to three parties on three devices in real time, over networks and cheap handsets where push delivery genuinely fails. WebSockets for state, FCM to wake the device, a native full-screen overlay for riders. Acceptance resolves server-side, so two riders tapping at once produces one winner rather than a race.
+
+### QuataTrade - P2P USDT marketplace with escrow
+
+A nine-state trade lifecycle with invariants enforced at the database level, not in application code. Controllers get refactored and migrations get written at 2am; if the database refuses an invalid transition, none of that can quietly release funds. The API and worker hold only an xpub, so a break-in on the web server cannot move a single USDT.
+
+100% branch coverage on ledger, escrow and fees | fault-injection tests for deadlock and serialization paths
+
+### Indian Cultura - Heritage e-commerce, India
+
+Storefront and admin console, two payment gateways, cash-on-delivery settlement, returns, refunds, international shipping.
+
+58 tables | 404 endpoints | 8 roles | 578 backend tests | ~193k lines
+
+**The hard problem.** Refunds. A refund cannot be issued until gateway settlement is confirmed - enforced in code and pinned by a test. Cash on delivery has its own ledger tracking what the courier actually remitted. Returns are append-only events, and GST recomputes per line so partial returns survive an audit.
+
+## Also built
+
+| Project | What it is |
+|---|---|
+| **EByAi** | AI exam-prep for JEE, NEET, CAT and CLAT. 165k+ question bank, RAG doubt-solver, adaptive practice. Web, Flutter and Expo clients. |
+| **SCM Insights** | B2B customs and trade intelligence, India. Six months of continuous development, 24 of 31 pages server-rendered. |
+| **ImpexInfo** | Trade-data service with a scraping pipeline and encrypted Excel reports. Consolidated three repositories plus one unversioned service into one monorepo. |
+| **QuataDigital** | Corporate site plus HR, hiring, CMS and a WhatsApp platform with an AI agent. 265 endpoints, 908 tests. |
+| **QuataSeo** | Multi-tenant SEO engine. Six other products consume it as shared infrastructure. |
+| **QuataMaps** | Digital addressing for Cameroon. Permanent codes with a QR and public page per building, immutable by design. |
+| **BellaBliss** | Bilingual jewellery and perfume shop. Mobile money, loyalty, gift cards, statutory TVA invoices. |
+| **SCM Info** | Directory storefront sharing one backend with SCM Insights and zero frontend code. 16 pages, fully server-rendered. |
+| **India 99s** | Members-only portal for India's women pilot organisation. MERN and Firebase with real-time integration. |
+
+## Stack
+
+**Frontend** React 19, Next.js App Router, TypeScript, Redux Toolkit, TanStack Query, Tailwind CSS
+
+**Backend** Python, FastAPI, Flask, Node.js, NestJS, Express, Celery, BullMQ
+
+**Data** PostgreSQL, Alembic, Prisma, Kysely, pgvector, MongoDB, MySQL, Redis
+
+**Mobile** Flutter, React Native
+
+**Payments** MTN MoMo, Orange Money, Razorpay, PhonePe, PayGlocal, Stripe
+
+**Infra** Docker, nginx, Caddy, systemd, PM2, GitHub Actions, VPS, Azure
+
+**AI** RAG pipelines, Ollama, pgvector embeddings, self-hosted inference
+
+---
+
+Most repositories here are private client work. Happy to walk through architecture or share code on request.
+
+**khanrustam2809@gmail.com**
