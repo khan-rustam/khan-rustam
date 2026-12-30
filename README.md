@@ -1,89 +1,99 @@
 # Rustam Khan
 
-**Full-Stack Developer** - payments, marketplaces, and systems where being wrong costs money.
+**Full-Stack Developer** - payments, SaaS and platforms where being wrong costs money.
 
-[LinkedIn](https://www.linkedin.com/in/khan-rustam/) | khanrustam2809@gmail.com
+[rustamdev.in](https://rustamdev.in) | [Resume (PDF)](https://rustamdev.in/Rustam_Khan_Resume.pdf) | [LinkedIn](https://www.linkedin.com/in/khan-rustam/) | khanrustam2809@gmail.com
 
 ---
 
-I build web platforms end to end - React and Next.js on the front, Python/FastAPI and Node/NestJS behind, PostgreSQL underneath, deployed and maintained on real infrastructure.
+I build production systems end to end: Next.js on the front, NestJS and FastAPI behind, PostgreSQL underneath, Flutter apps on Android, macOS and Windows, and the servers, CI and backups that keep them running.
 
-Most of my work sits in systems where a bug moves money rather than a button: a mobile-money platform on live MTN and Orange rails, a P2P crypto marketplace with escrow, a six-vertical booking super-app, e-commerce with cash-on-delivery settlement.
+26 platforms shipped in 4+ years. Most of them handle money or identity: a mobile-money platform on live MTN and Orange rails, a WhatsApp Business SaaS, an HR and payroll platform, a six-vertical booking super-app.
 
 **Currently** Full Stack Developer at Aashita Technosoft, taking selected freelance work alongside it.
 
 ## Flagship work
 
-### QuataPay - Mobile money and card payments, Cameroon
+### [QuataPay](https://quatapay.com) - Mobile money and card payments, Cameroon
 
-Wallets, agent cash-in/out, merchant POS, bill pay, remittances, virtual cards. Live on MTN MoMo and Orange Money.
+Wallets, agent cash-in/out, merchant payments, invoicing with hosted checkout, fundraising. Live on MTN MoMo and Orange Money.
 
-272 tables | 1,390 endpoints | 475 pages | 3 Flutter apps | ~687k lines
+~2,100 endpoints | ~417 tables | 3 Flutter apps on Google Play
 
-**The hard problem.** Users are on networks where a timed-out request has an unknown outcome, so retries are the normal case, not the edge case. Balances derive from an append-only ledger where every entry carries a database-unique idempotency key. A replayed transfer hits a constraint and returns the original result instead of moving money twice. Optimistic locking on a balance column would have been simpler to write and impossible to audit.
+**The hard problem.** On these networks a timed-out request has an unknown outcome, so retries are the normal case. Balances derive from an append-only ledger where every entry carries a database-unique idempotency key. A replayed transfer hits a constraint and returns the original result instead of moving money twice.
 
-### Abaqwa - Six-vertical booking super-app, Cameroon
+### [BaatZo](https://baatzo.com) - WhatsApp Business SaaS, India
 
-Hotels, ride-hailing, parcels, intercity bus, car rental, errands - one customer app, a driver app, a hotel-staff app and a large admin console.
+Campaigns, a shared team inbox, AI replies, payment links and a public API, built on the Meta Cloud API as a direct Tech Provider. Sole developer.
 
-186 tables | 874 endpoints | 12 roles | 1,276 backend tests | ~404k lines
+~890 endpoints | ~200 tables | 2,600+ backend tests
 
-**The hard problem.** Keeping six unrelated booking types on one schema. Each vertical got its own tables and state machine; only money, identity, notifications and support are shared. A generic bookings table with a type column makes the question "why did this charge the wrong commission" unanswerable.
+**The hard problem.** One missing WHERE clause would show a client's chats to a competitor. So Postgres enforces the tenant boundary: every tenant table has a row-level security policy, a query with no workspace set returns no rows, and a test fails the build on any tenant table without a policy.
 
-### QuataFood - Delivery marketplace, Cameroon
+### [Huddle](https://huddle.aashita.ai) - HR, payroll and work platform
 
-Customers, riders, restaurants with a POS, admin. Three native apps and five web portals on one backend.
+Attendance with face and location punch, leave, payroll with TDS, tasks, chat and video calls. FastAPI, Next.js and one Flutter app on macOS, Windows and Android.
 
-122 tables | 567 endpoints | 2,577 end-to-end tests | ~370k lines
+601 endpoints | 107 tables | ~2,900 backend tests | 100+ app releases
 
-**The hard problem.** Getting a live order to three parties on three devices in real time, over networks and cheap handsets where push delivery genuinely fails. WebSockets for state, FCM to wake the device, a native full-screen overlay for riders. Acceptance resolves server-side, so two riders tapping at once produces one winner rather than a race.
+**The hard problem.** Making sure a convenient new feature never widens who can see pay. AI assistants connect through an MCP server with a short, fixed list of work tools. Pay, bank details and identity papers have no tool at all, so no setting can expose them to a model.
 
-### QuataTrade - P2P USDT marketplace with escrow
+### [Abaqwa](https://abaqwa.com) - Six-vertical booking super-app, Cameroon
 
-A nine-state trade lifecycle with invariants enforced at the database level, not in application code. Controllers get refactored and migrations get written at 2am; if the database refuses an invalid transition, none of that can quietly release funds. The API and worker hold only an xpub, so a break-in on the web server cannot move a single USDT.
+Hotels, rides, parcels, intercity bus, car rental and errands on one backend.
 
-100% branch coverage on ledger, escrow and fees | fault-injection tests for deadlock and serialization paths
+~1,260 endpoints | ~245 tables | 3 Flutter apps
 
-### Indian Cultura - Heritage e-commerce, India
+**The hard problem.** Keeping six unrelated booking types on one schema. Each vertical has its own tables and state machine; only money, identity, notifications and support are shared.
 
-Storefront and admin console, two payment gateways, cash-on-delivery settlement, returns, refunds, international shipping.
+### [QuataFood](https://quatafood.com) - Delivery marketplace, Cameroon
 
-58 tables | 404 endpoints | 8 roles | 578 backend tests | ~193k lines
+Customer, partner and rider apps on one backend, with real-time dispatch and QuataPay checkout.
 
-**The hard problem.** Refunds. A refund cannot be issued until gateway settlement is confirmed - enforced in code and pinned by a test. Cash on delivery has its own ledger tracking what the courier actually remitted. Returns are append-only events, and GST recomputes per line so partial returns survive an audit.
+709 endpoints | 147 tables | 2,577 end-to-end tests | 3 Flutter apps
+
+**The hard problem.** Getting a live order to three parties on three devices, on networks where push delivery genuinely fails. Acceptance resolves server-side, so two riders tapping at once produces one winner rather than a race.
+
+### [CRUIZE Skincare](https://cruizeskincare.com) - Bilingual e-commerce, Cameroon
+
+Storefront and admin in English and French, paid in XAF through QuataPay.
+
+351 endpoints | 97 tables | 640+ tests
+
+**The hard problem.** Never selling stock that isn't there. Only one service may touch stock quantities, and an invariant ties stock on hand to the sum of every movement and batch.
+
+## Open source
+
+- **[system-design-skill](https://github.com/khan-rustam/system-design-skill)** - a Claude Code skill that audits a codebase's system design and ranks every finding with file:line evidence and a fix.
+- **[web-security](https://github.com/khan-rustam/web-security)** - a 20-control web security baseline with a scanner that checks 11 of the controls in about 5 seconds.
 
 ## Also built
 
 | Project | What it is |
 |---|---|
-| **EByAi** | AI exam-prep for JEE, NEET, CAT and CLAT. 165k+ question bank, RAG doubt-solver, adaptive practice. Web, Flutter and Expo clients. |
-| **SCM Insights** | B2B customs and trade intelligence, India. Six months of continuous development, 24 of 31 pages server-rendered. |
-| **ImpexInfo** | Trade-data service with a scraping pipeline and encrypted Excel reports. Consolidated three repositories plus one unversioned service into one monorepo. |
-| **QuataDigital** | Corporate site plus HR, hiring, CMS and a WhatsApp platform with an AI agent. 265 endpoints, 908 tests. |
-| **QuataSeo** | Multi-tenant SEO engine. Six other products consume it as shared infrastructure. |
-| **QuataMaps** | Digital addressing for Cameroon. Permanent codes with a QR and public page per building, immutable by design. |
-| **BellaBliss** | Bilingual jewellery and perfume shop. Mobile money, loyalty, gift cards, statutory TVA invoices. |
-| **SCM Info** | Directory storefront sharing one backend with SCM Insights and zero frontend code. 16 pages, fully server-rendered. |
-| **India 99s** | Members-only portal for India's women pilot organisation. MERN and Firebase with real-time integration. |
+| **[Impex Info](https://impexinfo.com)**, **[SCM Insights](https://scminsights.org)**, **[SCM Info](https://scm-info.com)** | Trade-data platform for India: a 21.9M-company index, customs duty and landed-cost tools, and the Python pipeline behind them. |
+| **Indian Cultura** | Heritage e-commerce with two payment gateways, cash-on-delivery settlement, and GST recomputed per line on returns. |
+| **Quata Digital** | Corporate site plus the internal HR, hiring and CMS system behind it. |
+| **BellaBliss** | Bilingual jewellery and perfume shop with mobile money and statutory TVA invoices. |
+| **India 99s** | Members' portal for India's women pilots' organisation. |
+| **EByAi** | Exam-prep platform (co-developed): billing, five-language interface, database failover. |
 
 ## Stack
 
-**Frontend** React 19, Next.js App Router, TypeScript, Redux Toolkit, TanStack Query, Tailwind CSS
+**Frontend** React 19, Next.js 16 (App Router), TypeScript, TanStack Query, Redux Toolkit, Tailwind CSS v4, shadcn/ui
 
-**Backend** Python, FastAPI, Flask, Node.js, NestJS, Express, Celery, BullMQ
+**Backend** NestJS, FastAPI, Flask, Express, SQLAlchemy 2, Prisma 7, WebSockets / SSE, MCP servers
 
-**Data** PostgreSQL, Alembic, Prisma, Kysely, pgvector, MongoDB, MySQL, Redis
+**Data** PostgreSQL (row-level security, pgvector, pgbouncer, point-in-time recovery), Redis, MongoDB
 
-**Mobile** Flutter, React Native
+**Mobile and desktop** Flutter (Android, macOS, Windows), Riverpod, FCM
 
-**Payments** MTN MoMo, Orange Money, Razorpay, PhonePe, PayGlocal, Stripe
+**Payments and messaging** Razorpay, MTN MoMo, Orange Money, PhonePe, PayGlocal, Stripe, Meta WhatsApp Cloud API
 
-**Infra** Docker, nginx, Caddy, systemd, PM2, GitHub Actions, VPS, Azure
+**Infra** Docker, nginx, PM2, systemd, self-hosted GitHub Actions, Cloudflare, k6 + Grafana
 
-**AI** RAG pipelines, Ollama, pgvector embeddings, self-hosted inference
+**AI** Claude Code agents and skills, Model Context Protocol, RAG, LLM vision
 
 ---
 
-Most repositories here are private client work. Happy to walk through architecture or share code on request.
-
-**khanrustam2809@gmail.com**
+Most repositories here are private client work. Happy to walk through architecture on request.
